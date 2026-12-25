@@ -13,7 +13,7 @@ header{padding:36px 0 12px;flex-wrap:wrap}
 h1,h2,h3,p,ul{margin:0}
 h1,h2{font:normal 2.65rem/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#000}
 h1 span{font:500 .52em/1.25 "Microsoft YaHei",sans-serif;letter-spacing:0;white-space:nowrap;color:#000;vertical-align:middle}
-nav{gap:20px;font-size:.925rem}
+nav{flex-wrap:wrap;gap:16px;font-size:.925rem}
 a,button{color:inherit;text-decoration:none}
 button{border:none;border-left:1px solid #d9d9d9;padding:0 0 0 16px;background:none;color:#000;font:inherit;cursor:pointer}
 a:hover,button:hover,summary:hover{color:#000;text-decoration:underline;text-underline-offset:4px}
@@ -37,7 +37,7 @@ li+li{margin-top:4px}
 .entry+.entry{margin-top:10px}
 #awards .entry+.entry{padding-top:10px;border-top:1px solid #eaeaea}
 footer{margin-top:26px;padding:14px 0 24px;border-top:1px solid #d9d9d9}
-@media(max-width:850px){header{flex-direction:column;align-items:flex-start;gap:10px;padding-top:24px}nav{width:100%;max-width:380px;gap:6px}}
+@media(max-width:900px){header{flex-direction:column;align-items:flex-start;gap:10px;padding-top:24px}nav{width:100%;max-width:440px;gap:6px}}
 @media(max-width:560px){
 h1{font-size:clamp(1.5rem,7.6vw,2.45rem)}
 h2{font-size:1.38rem;margin-bottom:10px}
@@ -52,7 +52,7 @@ li+li{margin-top:7px}
 </style></head>
 <body id="top">
 <header id="about"><h1><a href="#top">Chenyao Zhao<wbr><span>「赵晨曜」</span></a></h1>
-<nav><a href="#about"><span lang="en">About</span><span lang="zh">简介</span></a><a href="#research"><span lang="en">Projects</span><span lang="zh">项目</span></a><a href="#awards"><span lang="en">Awards</span><span lang="zh">荣誉</span></a><a href="#news"><span lang="en">News</span><span lang="zh">动态</span></a><button type="button" onclick="document.documentElement.lang=document.documentElement.lang==='en'?'zh':'en'"><span lang="en">中文</span><span lang="zh">EN</span></button></nav></header>
+<nav><a href="#about"><span lang="en">About</span><span lang="zh">简介</span></a><a href="#research"><span lang="en">Projects</span><span lang="zh">项目</span></a><a href="#awards"><span lang="en">Awards</span><span lang="zh">荣誉</span></a><a href="#service"><span lang="en">Service</span><span lang="zh">服务</span></a><a href="#news"><span lang="en">News</span><span lang="zh">动态</span></a><button type="button" onclick="document.documentElement.lang=document.documentElement.lang==='en'?'zh':'en'"><span lang="en">中文</span><span lang="zh">EN</span></button></nav></header>
 <main><article><div>
 <p><span lang="en">I’m a third-year undergraduate studying Artificial Intelligence at <strong>China University of Mining and Technology</strong>.</span><span lang="zh">我在<strong>中国矿业大学</strong>人工智能专业读大三。</span></p>
 <p><span lang="en">I aspire to work at the intersection of technology and the humanities.</span><span lang="zh">致力于站到科技与人文的交织点上。</span></p>
@@ -69,6 +69,13 @@ li+li{margin-top:7px}
 <li><span lang="en">Second Prize (Jiangsu), SFLEP “Word Master Cup” National College English Competition</span><span lang="zh">“外教社·词达人杯”全国大学生英语竞赛江苏赛区二等奖</span></li>
 <li><span lang="en">Third Prize, May Day Mathematical Contest in Modeling</span><span lang="zh">五一数学建模竞赛三等奖</span></li></ul></div><div class="entry"><time>2025</time><ul><li><span lang="en">National Encouragement Scholarship</span><span lang="zh">国家励志奖学金</span></li>
 <li><span lang="en">Third Prize, National English Competition for College Students</span><span lang="zh">全国大学生英语竞赛三等奖</span></li></ul></div></div></section>
+<section id="service">
+<h2><span lang="en">Leadership &amp; Service</span><span lang="zh">学生工作与社会服务</span></h2>
+<ul>
+<li><span lang="en">Class Academic Representative</span><span lang="zh">班级学习委员</span></li>
+<li><span lang="en">Deputy Director, Chinese Classics Society, College Student Party Member Service Center</span><span lang="zh">学院学生党员工作站国学社副部长</span></li>
+</ul>
+</section>
 <section id="news"><h2><span lang="en">News</span><span lang="zh">近期动态</span></h2><div><div class="entry"><time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh">2026.12</span></time><div><span lang="en">Presented MineEye at the AIC national finals at Southeast University.</span><span lang="zh">在东南大学参加 AIC 全国总决赛，现场答辩展示“矿安天眼”。</span></div></div>
 <div class="entry"><time>2026</time><div><span lang="en">Built the first working prototype of MineEye for open-pit mine slope monitoring.</span><span lang="zh">完成“矿安天眼”露天矿边坡监测系统的首个原型。</span></div></div></div></section>
 </main><footer>© 2026 Chenyao Zhao<a href="#top"><span lang="en">Back to top</span><span lang="zh">返回顶部</span></a></footer></body></html>
