@@ -1,3 +1,5 @@
-Welcome!
-This is Chenyao Zhao's personal website:
-https://chenyao-99.github.io/
+# Chenyao Zhao | 赵晨曜
+
+Welcome to my personal academic homepage!
+
+🌐 [Visit my homepage](https://chenyao-99.github.io/)
